@@ -1,0 +1,12 @@
+[project]
+name = "geti-demo"
+version = "0.1.0"
+description = "Synthetic stamp detection demo with YOLOX-S and local Intel Geti integration."
+readme = "Readme.md"
+requires-python = ">=3.11"
+dependencies = [
+    "Pillow>=10.0",
+]
+
+[tool.uv]
+package = false
