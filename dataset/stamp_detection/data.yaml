@@ -1,0 +1,6 @@
+path: dataset/stamp_detection
+train: images/train
+val: images/val
+test: images/test
+names:
+  0: stamp
